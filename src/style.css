@@ -179,3 +179,9 @@ html{scroll-behavior:smooth;background:#17151e}body{margin:0;background:#17151e;
 .action-pad button:active{transform:scale(.96);filter:brightness(1.2)}
 .arena-hint span{margin-left:12px}
 @media(max-width:600px){.action-pad{grid-template-columns:repeat(2,minmax(68px,1fr));gap:6px}.action-pad button{min-height:38px;font-size:10px}.arena-hint{font-size:8px}}
+
+
+/* NEXORA dual-view combat toggle */
+.view-toggle{position:absolute;z-index:4;top:18px;left:50%;transform:translateX(-50%);padding:10px 14px;border:1px solid #b9e8e7;background:#172631d9;color:#efffff;font:800 9px 'Rajdhani',sans-serif;letter-spacing:.14em;border-radius:3px;cursor:pointer;pointer-events:auto;box-shadow:0 4px 18px #101b2a55}
+.view-toggle:active{transform:translateX(-50%) scale(.96)}
+@media(max-width:760px){.view-toggle{top:82px;left:auto;right:12px;transform:none;padding:9px 10px;font-size:8px}.view-toggle:active{transform:scale(.96)}.game-hud{padding-top:14px}}
