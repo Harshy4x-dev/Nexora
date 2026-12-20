@@ -56,3 +56,63 @@ footer{background:#02030af0;border-top:1px solid #28f2ff1a;font-family:'Rajdhani
 @media(max-width:900px){.realm-card{min-height:280px}}
 @media(max-width:600px){.nav{height:68px}.hero-copy{padding-left:17px}.hero h1{font-size:clamp(50px,12vw,76px)}.realm-card{min-height:245px}.realm-glyph{font-size:49px;margin:35px 0 20px}.playfield{height:290px}.section-top{margin-bottom:38px}.hero-copy p{max-width:335px}}
 @media(prefers-reduced-motion:reduce){.realm-card,.primary{transition:none}}
+
+
+/* NEXORA — gentle sunrise exploration world */
+:root{--void:#f4eee9;--cyan:#9bcbd0;--violet:#b6a9c8;--pink:#d99a8d;--mint:#a9bda9;--ink:#463d4a;--muted:#766d79}
+html,body{background:#e9d8d1;color:#493f4b;font-family:'Manrope',sans-serif}
+body{background:linear-gradient(180deg,#f4d9c9 0%,#e9e6e4 34%,#dce8e7 68%,#e9dcd9 100%)}
+.universe{filter:saturate(.82);opacity:1}
+.nav{background:linear-gradient(180deg,#f6e7dfed,#f6e7dfb0 72%,transparent);border-bottom:1px solid #ffffff70;backdrop-filter:blur(14px)}
+.wordmark,.loader-mark{color:#554957;text-shadow:none}
+.wordmark span,.loader-mark span{color:#b87d72}
+.navlinks{color:#695d6c}
+.navlinks a:hover{color:#a76f68}
+.nav-cta{color:#66515f;border-color:#bd968e;background:#fff8f35c;box-shadow:none}
+.hero{background:linear-gradient(90deg,#f3d9cd85,transparent 60%);color:#514451}
+.hero-copy{border-left-color:#c18d83}
+.hero-copy:before{background:linear-gradient(transparent,#c18d83);box-shadow:0 0 12px #c18d83}
+.hero h1,.section h2{color:#554958;text-shadow:none}
+.hero h1 span,.section h2 span,.journey-copy h2 span,.section-top h2 span{color:transparent;-webkit-text-stroke:1px #987b8c;text-shadow:none}
+.eyebrow,.section-kicker{color:#8b6f78}
+.hero-copy p,.journey-copy p,.section-top>p,.arcade-head p{color:#6f6671}
+.primary{background:linear-gradient(110deg,#b9d7d4,#e7c3b8);color:#514552;box-shadow:0 8px 24px #987b8c25;clip-path:none;border-radius:999px;font-family:'Manrope',sans-serif;font-weight:700;letter-spacing:.06em}
+.primary:hover{box-shadow:0 12px 28px #987b8c35}
+.hero-bottom,.hero-side{color:#806e79}
+.hero-bottom svg{color:#a77e86}
+.section{background:linear-gradient(180deg,#f1e7e2d9,#e9e8e5ed 18%,#e5ece9ed 84%,transparent);color:#514653}
+.journey{background:linear-gradient(180deg,#f0dfd8e8,#e9e8e5ed 45%,#e4ece9e8)}
+.portal-caption{color:#796b77}
+.portal-caption .line{background:#bd9189}
+.status{color:#8cae9e}
+.realms{background:linear-gradient(180deg,#e6ece9ed,#f0e6e2ed)}
+.realm-card{background:linear-gradient(145deg,#fffaf5d9,#e8eeebd9);border:1px solid #b9c7c2;box-shadow:0 12px 34px #72616b12,inset 0 1px #ffffff}
+.realm-card:before{background:radial-gradient(circle at 50% 42%,color-mix(in srgb,var(--realm) 15%,transparent),transparent 60%)}
+.realm-card:hover{box-shadow:0 18px 42px #8f78801c,inset 0 1px #ffffff}
+.realm-index{color:#9b777e}.realm-index span{color:#9a8e96}
+.realm-glyph{filter:none;text-shadow:none;opacity:.8}
+.realm-card h3{color:#554958;font-family:'Manrope',sans-serif;font-size:13px}
+.realm-card p{color:#807681}
+.realm-arrow{color:#a77e86;filter:none}
+.info-card{background:#fffaf3ed;border:1px solid #c8aaa5;box-shadow:0 16px 40px #76636b18;backdrop-filter:blur(18px)}
+.info-card h3{color:#9a777f}.info-card b{color:#665966}.info-card p{color:#776d78}
+.arcade{background:linear-gradient(180deg,#e9e6e5ed,#f2e0d8)}
+.arcade-icon{color:#b88b9b;filter:none}
+.gamebox{border:1px solid #c7b2bb;background:linear-gradient(145deg,#f8f1ed,#e4e9e7);box-shadow:0 16px 40px #76636b18}
+.gamehud{color:#81747e}.gamehud b{color:#8caeae}
+.playfield{border-color:#c8b8c4;background-color:#f6f0ec;background-image:linear-gradient(#c7b8c412 1px,transparent 1px),linear-gradient(90deg,#c7b8c412 1px,transparent 1px);box-shadow:inset 0 0 40px #d7c9c4}
+.gameoverlay h3{color:#655765}.gameoverlay p{color:#827681}
+.orb{background:radial-gradient(circle at 30% 28%,#fff,#b8d8d5 35%,#b98e9e 78%);box-shadow:0 0 18px #a8c9c4,0 0 36px #d4a9a4}
+.final-cta h2{color:#594a58}
+footer{background:#e9ded9ed;border-top:1px solid #cdbbb7;color:#887b83}
+footer .wordmark{color:#554958}
+.nova-launch{background:#fff8f1eF;color:#79616f;border:1px solid #c9aaa4;box-shadow:0 8px 24px #76636b20;backdrop-filter:blur(16px)}
+.nova-panel{background:#fffaf4f5;border:1px solid #c9b2ad;box-shadow:0 20px 60px #76636b2b;backdrop-filter:blur(20px)}
+.nova-head{color:#806879;border-bottom-color:#e2d4d0}
+.nova-head small{color:#a08c96}.nova-head button,.chatform button{color:#987783}
+.message.nova{background:#f0e9ed;color:#665b68;border-left-color:#b99aa8}
+.message.you{background:#e4eeeb;color:#526a68;border-right-color:#a2c6c0}
+.chatform{border-top-color:#e5d9d5}.chatform input{color:#554958}.chatform input::placeholder{color:#a09199}
+.loader{background:#f0e1db}.loader-mark{color:#554958}.loadtrack{background:#ddcbc6}.loadtrack i{background:#b98d88}
+@media(max-width:600px){.nav{background:#f4e7e1eF}.navlinks{background:#f8eee9f5}.menu-btn{color:#806879}.hero{background:linear-gradient(90deg,#f3d9cd9c,transparent)}}
+@media(prefers-reduced-motion:reduce){.orb{animation:none}}
