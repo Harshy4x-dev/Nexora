@@ -226,3 +226,10 @@ html{scroll-behavior:smooth;background:#17151e}body{margin:0;background:#17151e;
 .weapon-grid button:active{transform:scale(.98)}
 .ammo-tag{max-width:230px;font-size:10px}
 @media(max-width:700px){.weapon-select{padding:18px 14px}.weapon-grid{grid-template-columns:1fr}.weapon-grid button{min-height:75px;padding:13px}.weapon-grid button b{font-size:10px}.ammo-tag{top:142px;left:12px;max-width:160px;font-size:8px}}
+
+
+/* Dedicated RIFT RALLY presentation */
+@media(min-width:901px){.mode-grid{grid-template-columns:repeat(5,minmax(0,1fr))}}
+.rally-timer{top:92px;left:24px;padding:11px 13px;background:#172631d9;border:1px solid #a5d9d788;border-radius:3px;font-size:14px;letter-spacing:.12em}
+.rally-timer small{color:#c6f4e9}
+@media(max-width:760px){.rally-timer{top:142px;left:12px;font-size:11px}}
