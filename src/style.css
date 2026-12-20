@@ -171,3 +171,11 @@ html{scroll-behavior:smooth;background:#17151e}body{margin:0;background:#17151e;
 .mission-grid b{margin-top:auto;font:800 10px 'Rajdhani',sans-serif;letter-spacing:.12em;color:#9b766f}
 .mission-done b{color:#4f8977}
 @media(max-width:700px){.mission-section{padding:75px 6%}.mission-grid{grid-template-columns:1fr}.mission-grid article{min-height:175px}}
+
+/* Anime ninja combat controls */
+.action-pad{display:grid;grid-template-columns:repeat(2,minmax(74px,1fr));gap:8px}
+.action-pad button{min-height:42px;border:1px solid #8bcfd2;background:#263746;color:#f5fbff;border-radius:8px;font-family:'Rajdhani',sans-serif;font-weight:700;letter-spacing:.08em}
+.action-pad button.attack-button{background:#9b4658;border-color:#f0a2a8;color:#fff}
+.action-pad button:active{transform:scale(.96);filter:brightness(1.2)}
+.arena-hint span{margin-left:12px}
+@media(max-width:600px){.action-pad{grid-template-columns:repeat(2,minmax(68px,1fr));gap:6px}.action-pad button{min-height:38px;font-size:10px}.arena-hint{font-size:8px}}
