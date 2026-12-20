@@ -209,3 +209,8 @@ html{scroll-behavior:smooth;background:#17151e}body{margin:0;background:#17151e;
 .aim-reticle i{display:block;width:5px;height:2px;background:#f8ffff;box-shadow:0 0 5px #182b35}
 .aim-reticle b{width:3px;height:3px;border:1px solid #f8ffff;border-radius:50%;box-shadow:0 0 6px #182b35}
 @media(max-width:760px){.ammo-tag{top:142px;left:14px;font-size:10px}.ammo-tag small{font-size:7px}.aim-reticle{top:49%}}
+
+
+/* Precision melee counter feedback */
+.action-pad button:nth-child(6){border-color:#e9b58d;background:linear-gradient(145deg,#6b4b42,#3b3037);color:#ffe8d6}
+.ammo-tag{padding:8px 10px;background:#1b202b88;border:1px solid #ffffff38;border-radius:3px}
