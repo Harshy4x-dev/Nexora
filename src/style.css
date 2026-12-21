@@ -320,3 +320,70 @@ html,body{background:#050509;color:#f2edf0}
 .mission-grid article{background:linear-gradient(145deg,#21151b,#100d12);border-color:#71303e;box-shadow:0 14px 34px #0006}
 .mission-grid h3{color:#f2e8ea}.mission-grid p{color:#b7a6ac}.mission-grid small,.mission-grid b{color:#d48a93}
 .mission-grid article.mission-done{border-color:#b98d61;background:linear-gradient(145deg,#282018,#17120f)}
+
+
+/* DARK ASCENSION — combat HUD v2 */
+.arena-wrap{isolation:isolate}
+.game-hud{z-index:4;display:grid;grid-template-columns:minmax(170px,1fr) auto minmax(150px,1fr);align-items:start;gap:14px;padding:18px 20px;background:linear-gradient(180deg,#050407f2 0%,#09070bd9 66%,transparent 100%);pointer-events:none}
+.hud-brand{padding:10px 13px;border-left:2px solid #d84b61;background:linear-gradient(90deg,#a3223c22,transparent);min-width:0}
+.hud-brand span{font:800 12px 'Orbitron',sans-serif;letter-spacing:.13em;color:#fff;text-shadow:0 0 18px #e34c6438}
+.hud-brand small{font:700 9px 'Rajdhani',sans-serif;letter-spacing:.2em;color:#d89ba2;margin-top:5px}
+.hud-stats{gap:8px;padding:8px;background:#100b10c9;border:1px solid #a83b504f;box-shadow:0 8px 28px #0008}
+.hud-stats>div{min-width:67px;padding:5px 8px;grid-template-columns:16px auto;column-gap:5px;border-right:1px solid #ffffff16}
+.hud-stats>div:last-child{border:0}
+.hud-stats svg{width:14px;height:14px;color:#e45b70}
+.hud-stats b{font:800 14px 'Orbitron',sans-serif;color:#fff}
+.hud-stats small{font:700 8px 'Rajdhani',sans-serif;letter-spacing:.18em;color:#bd9da3}
+.wave-tag{justify-self:end;margin-top:5px;padding:8px 11px;text-align:right;border-right:2px solid #d8ad72;background:linear-gradient(270deg,#a3223c24,transparent);font:800 11px 'Orbitron',sans-serif;letter-spacing:.14em;color:#f4d8d0}
+.wave-tag small{max-width:190px;font:700 9px 'Rajdhani',sans-serif;letter-spacing:.12em;line-height:1.45;color:#d2b8bc}
+.ammo-tag{z-index:5;top:auto;bottom:18px;left:20px;max-width:260px;padding:11px 14px;border:1px solid #a83b5077;border-left:2px solid #d84b61;border-radius:2px;background:linear-gradient(110deg,#100b10f2,#09070bdc);box-shadow:0 8px 28px #0009;font:800 10px 'Orbitron',sans-serif;letter-spacing:.08em;color:#f7edef}
+.ammo-tag small{font:700 8px 'Rajdhani',sans-serif;letter-spacing:.17em;color:#d99aa2}
+.rally-timer{top:auto;bottom:18px;left:20px}
+.boss-meter{z-index:5;top:94px;width:min(390px,42%);padding:9px 13px 11px;border:1px solid #a83b5055;background:#09070bd9;box-shadow:0 8px 28px #0009}
+.boss-meter>b{font:800 10px 'Orbitron',sans-serif;letter-spacing:.18em;color:#f5d8d2}
+.boss-meter>div{height:7px;margin-top:9px;border:0;border-radius:0;background:#2a1119}
+.boss-meter i{background:linear-gradient(90deg,#6d1025,#d52d4b,#e7b77c);box-shadow:0 0 14px #e64c63;transition:width .2s}
+.view-toggle{z-index:6;top:18px;left:50%;padding:9px 12px;border:1px solid #a83b5077;border-radius:2px;background:#100b10e8;color:#f3dadd;font:800 9px 'Rajdhani',sans-serif;letter-spacing:.16em;box-shadow:0 6px 20px #0008}
+.arena-hint{z-index:4;bottom:20px;left:50%;transform:translateX(-50%);width:max-content;max-width:48%;text-align:center;padding:9px 13px;border:1px solid #ffffff1c;background:#09070bc9;color:#d7c5c8;font:700 9px 'Rajdhani',sans-serif;letter-spacing:.1em}
+.mobile-controls{z-index:6;bottom:14px;left:12px;right:12px;align-items:end;pointer-events:none}
+.mobile-controls button{pointer-events:auto;user-select:none;-webkit-user-select:none}
+.move-pad{padding:8px;border:1px solid #a83b5048;background:#09070bbd;backdrop-filter:blur(8px)}
+.move-pad button{width:39px;height:39px;border-radius:3px;border-color:#a83b5077;background:#211018ed;font-size:14px}
+.action-pad{display:grid;grid-template-columns:repeat(3, minmax(48px,1fr));gap:6px;padding:8px;border:1px solid #a83b5048;background:#09070bbd;backdrop-filter:blur(8px)}
+.action-pad button{width:auto;height:40px;min-height:40px;border-radius:2px;border:1px solid #a83b5077;background:#211018ed;font:800 8px 'Rajdhani',sans-serif;letter-spacing:.1em}
+.action-pad button.attack-button{width:auto;height:48px;min-height:48px;grid-row:span 2;background:linear-gradient(145deg,#b72b47,#67182b);border:1px solid #f08b96;color:#fff;box-shadow:0 0 18px #b72b4740}
+.action-pad button:disabled{opacity:.48}
+.game-over{z-index:10;backdrop-filter:blur(8px)}
+@media(max-width:760px){
+ .game-hud{grid-template-columns:1fr auto;gap:7px;padding:12px 10px;background:linear-gradient(180deg,#050407f5,#09070bdc 78%,transparent)}
+ .hud-brand{padding:7px 9px}
+ .hud-brand span{font-size:9px;letter-spacing:.08em}
+ .hud-brand small{font-size:7px;letter-spacing:.12em}
+ .hud-stats{gap:2px;padding:4px}
+ .hud-stats>div{min-width:49px;padding:4px 3px;grid-template-columns:12px auto;column-gap:3px}
+ .hud-stats svg{width:11px;height:11px}
+ .hud-stats b{font-size:10px}
+ .hud-stats small{font-size:6px;letter-spacing:.1em}
+ .wave-tag{grid-column:1/-1;justify-self:start;margin:0 0 0 9px;padding:4px 8px;font-size:9px;text-align:left}
+ .wave-tag small{max-width:245px;font-size:8px;margin-top:3px}
+ .view-toggle{top:104px;right:10px;left:auto;transform:none;padding:7px 9px;font-size:7px}
+ .boss-meter{top:143px;width:62%;padding:7px 9px}
+ .boss-meter>b{font-size:8px}
+ .ammo-tag{bottom:174px;left:10px;max-width:150px;padding:8px 9px;font-size:8px}
+ .ammo-tag small{font-size:7px}
+ .rally-timer{bottom:174px;left:10px;font-size:9px}
+ .arena-hint{display:none}
+ .mobile-controls{bottom:10px;left:8px;right:8px;gap:8px}
+ .move-pad{padding:5px}
+ .move-pad button{width:33px;height:33px;font-size:12px}
+ .action-pad{grid-template-columns:repeat(3,minmax(42px,1fr));gap:4px;padding:5px}
+ .action-pad button{height:35px;min-height:35px;font-size:7px}
+ .action-pad button.attack-button{height:44px;min-height:44px}
+}
+@media(max-width:390px){
+ .hud-stats>div{min-width:43px}
+ .hud-brand span{font-size:8px}
+ .action-pad{grid-template-columns:repeat(3,minmax(37px,1fr))}
+ .action-pad button{font-size:6px}
+ .move-pad button{width:30px;height:30px}
+}
