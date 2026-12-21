@@ -272,3 +272,51 @@ html,body{background:#090817;color:#f4f0ff}
 .mission-section{background:linear-gradient(140deg,#e7e3f3,#dcebed);color:#302b46}.mission-section h2{color:#302b46}.mission-section h2 em{-webkit-text-stroke-color:#8b77b9}.mission-grid article{background:linear-gradient(145deg,#fff,#e8e9f5);border-color:#c6c0dd;box-shadow:0 10px 28px #38305a12}.mission-grid h3{color:#38314e}.mission-grid p{color:#716a83}.mission-grid small,.mission-grid b{color:#8270b0}.mission-grid article.mission-done{border-color:#80b9b6;background:linear-gradient(145deg,#f5ffff,#e3f2f0)}
 @media(max-width:760px){.game-hero{min-height:720px;background:linear-gradient(180deg,#0b0919b8,transparent 65%)}.play-section{padding-top:75px}}
 @media(prefers-reduced-motion:no-preference){.sun-disc{animation:nexoraBreath 8s ease-in-out infinite alternate}.hero-orbit{animation:nexoraOrbit 24s linear infinite}.art-crystal{animation:nexoraFloat 5s ease-in-out infinite alternate}.crystal-two{animation-delay:-2.5s}@keyframes nexoraBreath{to{transform:scale(1.045);filter:hue-rotate(12deg)}}@keyframes nexoraOrbit{to{transform:rotate(342deg)}}@keyframes nexoraFloat{to{translate:0 -13px}}}
+
+
+/* DARK ASCENSION — mature cinematic anime action direction */
+:root{--nex-void:#050509;--nex-night:#0b0b12;--nex-violet:#a21d42;--nex-cyan:#8ac8d0;--nex-gold:#d8ad72}
+html,body{background:#050509;color:#f2edf0}
+.nexora-game{background:radial-gradient(ellipse at 70% 12%,#32101d 0%,#130d14 34%,#050509 78%)}
+.nexora-game:before{opacity:.13;background-image:radial-gradient(1px 1px at 8% 18%,#fff 99%,transparent),radial-gradient(1px 1px at 73% 22%,#f1a4a8 99%,transparent),radial-gradient(2px 2px at 44% 67%,#fff 99%,transparent),radial-gradient(1px 1px at 91% 76%,#d8ad72 99%,transparent)}
+.game-nav{background:linear-gradient(180deg,#07070bf5,#07070bd9 80%,transparent);border-bottom:1px solid #b8324a35}
+.game-logo span{color:#d84b61;text-shadow:0 0 18px #d84b6170}
+.game-nav nav a,.nav-play{color:#c6b9bd}.game-nav nav a:hover{color:#ff9ca8}
+.nav-play{border-color:#a83b50;background:linear-gradient(110deg,#8c1d321f,#d8ad7210);color:#f2e8e9}
+.game-hero{background:radial-gradient(ellipse at 78% 48%,#8e1d3428,transparent 48%),linear-gradient(100deg,#08070bdc,transparent 76%)}
+.pretitle,.section-label{color:#d68b91}.pretitle i,.demo-pill i{background:#e04b62;box-shadow:0 0 15px #e04b62}
+.game-hero h1,.world-section h2,.about-section h2{color:#f5eff0;text-shadow:0 10px 55px #000}
+.game-hero h1 em,.world-section h2 em,.about-section h2 em{background:linear-gradient(100deg,#f0d0b2,#d94a62 52%,#a8cbd0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-copy>p{color:#b9aeb2}.hero-play{background:linear-gradient(105deg,#e1b27d,#b52c48 62%,#671b2d);color:#fff7f1;box-shadow:0 12px 38px #a3223c50}
+.hero-note,.hero-bottom,.hero-side{color:#9b898f}
+.sun-disc{background:radial-gradient(circle at 38% 32%,#fff0d7,#bd5366 38%,#521b31 70%,#160d18);box-shadow:0 0 90px #a5223e55,0 0 170px #c98a5b18}
+.art-island{background:linear-gradient(180deg,#5d5964,#29242e 45%,#100d14);filter:drop-shadow(0 28px 32px #000)}
+.art-crystal{background:linear-gradient(90deg,#9b344b,#e8d3c7,#6e243b);filter:drop-shadow(0 0 18px #d54c62a8)}
+.hero-orbit{border-color:#d34a5c70;box-shadow:0 0 22px #a21d4220}
+.mode-section,.loadout-section{background:linear-gradient(145deg,#171016,#09080d 72%);color:#f2edf0;border-color:#9b263b35}
+.mode-section h2,.loadout-section h2,.play-heading h2{color:#f4edef}
+.mode-section h2 em,.loadout-section h2 em,.play-heading h2 em{color:#df6474}
+.mode-grid button,.fighter-grid button,.weapon-grid button{background:linear-gradient(145deg,#26171e,#100d12);border-color:#a33b4b55;color:#f5edef}
+.mode-grid button:hover,.fighter-grid button:hover,.weapon-grid button:hover{border-color:#e06a78;box-shadow:0 16px 40px #000b,0 0 25px #9d24371c}
+.mode-grid button.active,.fighter-grid button.selected,.weapon-grid button.selected{border-color:#e06a78;background:linear-gradient(145deg,#3a1c28,#171016);box-shadow:inset 0 0 0 1px #e06a7838,0 0 26px #9d24372b}
+.mode-grid button small,.weapon-upgrade small{color:#df8790}
+.fighter-grid span,.weapon-grid button span,.mode-grid button span,.weapon-upgrade p{color:#b8a9ae}
+.weapon-select,.weapon-upgrade{background:#0a090e;border-color:#9b263b55}
+.weapon-upgrade h3{color:#f4edef}.weapon-upgrade button{background:linear-gradient(105deg,#d8ad72,#b8324a);color:#160b10}
+.play-section{background:linear-gradient(180deg,#09080d,#140d13 50%,#070609);border-color:#a32c4238}
+.play-heading p{color:#b8a9ae}.demo-pill{border-color:#d34a5c66;color:#f0c8cb}
+.arena-wrap{border-color:#a93a4d99;background:#08070b;box-shadow:0 28px 100px #000,0 0 42px #9b263b20}
+.world-section{background:linear-gradient(135deg,#100d12,#21121a 55%,#09080d);color:#f4edef}
+.world-section h2{color:#f4edef}.realm-list article{border-color:#a32c4244}.realm-list article>b{color:#e16a78}.realm-list h3{color:#f3e9eb}.realm-list p,.realm-list article>span{color:#b4a4aa}
+.about-section{background:linear-gradient(125deg,#08070b,#1b1017);border-color:#9b263b35}.about-section>p{color:#b8a9ae}
+.game-footer{background:#050509;border-color:#8e263a55;color:#95868c}
+.boss-meter>div{border-color:#d8ad72;background:#10080d}.boss-meter i{background:linear-gradient(90deg,#711629,#e64c63,#d8ad72);box-shadow:0 0 16px #e64c63}
+.hud-stats svg{color:#e46a7a}.ammo-tag{background:#09070bdc;border-color:#a43b50;color:#f4edef}.ammo-tag small{color:#d7aeb4}
+.view-toggle{background:#100b11ed;border-color:#d34a5c;color:#f6dadd}
+.move-pad button,.action-pad button{background:#171016ed;border-color:#9b3b4c;color:#f4edef}.action-pad button.attack-button{background:linear-gradient(135deg,#a41f3a,#e06a78);color:#fff}
+.game-over{background:#080509f2}.game-over button{background:linear-gradient(105deg,#d8ad72,#b8324a);color:#160b10}
+.mission-section{background:linear-gradient(140deg,#171016,#0a090d);color:#f4edef}
+.mission-section h2{color:#f4edef}.mission-section h2 em{-webkit-text-stroke-color:#c65b6d}
+.mission-grid article{background:linear-gradient(145deg,#21151b,#100d12);border-color:#71303e;box-shadow:0 14px 34px #0006}
+.mission-grid h3{color:#f2e8ea}.mission-grid p{color:#b7a6ac}.mission-grid small,.mission-grid b{color:#d48a93}
+.mission-grid article.mission-done{border-color:#b98d61;background:linear-gradient(145deg,#282018,#17120f)}
